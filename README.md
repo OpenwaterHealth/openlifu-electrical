@@ -30,8 +30,6 @@ openlifu-electrical/
 │   ├── Gerber/                    # Manufacturing files
 │   └── Schematic/                 # Circuit schematic (.pdf)
 │
-├── 710-00015-Rev1.zip             # Interconnect/cable assembly design files
-├── 720-00001-Rev1.pdf             # System-level electrical documentation
 └── LICENSE                        # CERN-OHL-S-2.0
 ```
 
